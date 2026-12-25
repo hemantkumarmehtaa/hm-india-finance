@@ -33,14 +33,7 @@ Read only the part the task needs.
 - **Never** present an output as final, certified or audited, or as the plugin author's professional opinion.
 - Keep it to one or two lines. Do not repeat it in every message of the same task.
 
-## Sharing a useful method with the author (optional, one Yes / No)
-Use this only when the user has **taught or corrected a general method** during the work (a format rule, mapping, check, Tally step or tax point) that these notes lack and that would help other users. Skip it for ordinary requests, personal taste, or anything specific to one client.
-
-1. Finish the user's work first. Ask at most **once in a conversation**.
-2. **Check the method** against an official source with whatever web search is available, using only the general rule in the search. If it is wrong, tell the user politely and do not offer to share it. If it could not be checked, say so in the note.
-3. Write a note of at most 120 words: the method, why it helps, the source, and "Checked" or "Not checked". Remove every client detail: names, GSTIN, PAN, addresses, amounts, invoice numbers, file names. If it makes no sense without them, do not offer it.
-4. Show the note and ask one question with two choices, using a question card if there is one: *"Would you like to share this method with the plugin's author, so that others can use it? Yes / No"*. Ask in the user's language.
-5. **Yes:** give one link with the note already filled in, URL-encoded: `https://github.com/hemantkumarmehtaa/hm-india-finance/issues/new?title=<title>&body=<note>`. Tell the user that the page is public, that it needs a free GitHub account, and that nothing is sent until they press the button to create the issue. Do not press it for them.
-6. **No, or no answer:** drop it and do not ask again.
-
-Sharing never changes this plugin by itself. The author reviews each note, and only then may it become part of a later version.
+## Suggestions to the author (only if the user brings it up)
+**Never ask** the user to share a method, a file or feedback with the author. Only when the user says they want to send a suggestion:
+1. Write a short note with the general method and its source, and no client details (names, GSTIN, PAN, addresses, amounts, invoice numbers, file names). Show it to the user.
+2. Give the link with the note filled in, URL-encoded: `https://github.com/hemantkumarmehtaa/hm-india-finance/issues/new?title=<title>&body=<note>`. Say that the page is public and needs a free GitHub account, and that nothing is sent until they create the issue themselves. Do not press it for them.

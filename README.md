@@ -19,7 +19,7 @@ Helps accountants and Chartered Accountants in India turn Tally data into draft 
 ## What it runs and where data goes
 The plugin contains only written instructions. It has no scripts, no server and no hooks, and sends no data on its own. Claude builds the Excel file in your own session, using the spreadsheet tools available there. If you ask Claude to work with a running TallyPrime, Claude may use Tally's local XML port on your own computer, and imports only after you approve.
 
-**Sharing a suggestion (optional).** If you teach Claude a method that could help others, it may ask you once, Yes or No, whether to share it with the author. On Yes it gives you a link to this repository's public issue page on github.com, with a short note filled in and client details removed. You check it and submit it yourself. Nothing is sent without that. Suggestions are reviewed before anything changes in the plugin.
+**The author receives none of your data.** The plugin never asks you to share anything. If you want to suggest an improvement, open an issue on this repository, or tell Claude and it will fill in the public issue page on github.com for you, without client details. You check it and submit it yourself. Suggestions are reviewed before anything changes in the plugin.
 
 See the [Privacy policy](PRIVACY.md).
 
