@@ -95,7 +95,7 @@ A bill of materials is a plan, not proof of use. Large gaps mean theft, wastage 
 - **Reports in a browser or phone** are for viewing. Treat them as sensitive: limit users and remove those who leave.
 - **Export:** choose Excel for working, PDF for sending, XML for another system. Set the period and level of detail before exporting.
 - **Import:** use the sample Excel layout for the voucher type, map the columns once, test with five rows, then load the rest. See B12 in `Tally_Basics.md`.
-- **XML reading:** see T4 in `GST_TDS_Notes.md`.
+- **Reading from a running Tally:** see T4 in `GST_TDS_Notes.md`.
 
 ## A12. Payroll beyond the basics
 - Keep a new salary detail with an effective date for each revision, so old payslips do not change.

@@ -56,7 +56,7 @@ Accounting Standards apply separately from these notes, so the relaxation did no
 
 ## S3. Get the figures from Tally
 1. Confirm the company and period (see SKILL.md: one client at a time, light reads).
-2. Export the Trial Balance: Display More Reports > Trial Balance, ledger-wise, for each period. If reading by XML, follow `GST_TDS_Notes.md` T4 (negative = Dr).
+2. Export the Trial Balance: Display More Reports > Trial Balance, ledger-wise, for each period. If reading from a running Tally, follow `GST_TDS_Notes.md` T4 (negative = Dr).
 3. Check total Dr = total Cr. Do not continue on a TB that does not tally.
 4. Check stock: a Tally TB often shows *opening* stock. Ask for the closing stock at both period ends and enter it on the Inputs sheet. Treat the TB figure as closing only when that is confirmed.
 5. Use the TB **before** the year-end transfer of profit, with income and expense ledgers still open.
@@ -75,10 +75,10 @@ Show changes on the Variance sheet. With a budget, add budget and budget varianc
 ## S5. Look for missing entries: list, never adjust silently
 Check whether the period has: depreciation, salary/PF/ESI and other expense provisions, interest accrued, prepaid, doubtful debts, stock write-down, forex restatement, current and deferred tax, current maturities of loans, and GST/TDS balances that do not match returns.
 
-Give a table: Item | Why it looks missing | Estimated amount, if it can be worked out | Proposed entry. Prepare entries as in F2 and post only after the user approves. For monthly or YTD statements, say which year-end entries are not included.
+Give a table with these columns: item, why it looks missing, estimated amount (if it can be worked out), proposed entry. Prepare entries as in F2 and post only after the user approves. For monthly or YTD statements, say which year-end entries are not included.
 
 ## S6. Variance and key metrics
-- Change % = (current - previous) / |previous| x 100. If the previous figure is nil, write "New"; do not show a %.
+- Change % = (current less previous) divided by the previous figure (ignoring its sign), times 100. If the previous figure is nil, write "New"; do not show a %.
 - Default flag: more than 10% **and** more than ₹1 lakh. Change the limit to suit the client's size and state the limit used.
 - Mark each change favourable or adverse by its effect on profit: higher income is favourable, higher expense is adverse.
 - In the write-up, show margin changes in percentage points. The Ratios sheet shows the relative change, because the Schedule III 25% test is on the ratio itself.
@@ -95,7 +95,7 @@ Give a table: Item | Why it looks missing | Estimated amount, if it can be worke
 
 For companies, also give the Schedule III ratios, explaining any that moved more than 25% from last year.
 
-**Variance table:** Line | Change (₹) | Change (%) | Favourable/Adverse | Driver | Action.
+**Variance table columns:** line, change in ₹, change in %, favourable or adverse, driver, action.
 
 ## S7. Final checks and output
 - [ ] Balance Sheet tallies in both years.
@@ -114,7 +114,7 @@ For companies, also give the Schedule III ratios, explaining any that moved more
 ## S8. Build the workbook
 Build it in Excel with live formulas, so that a changed ledger or stock figure flows through. Use whatever spreadsheet tools the session has.
 
-**1. TB & Mapping sheet:** Ledger | Tally reserved group | Mapped by | Line (current) | Line (previous) | Current Dr | Current Cr | Previous Dr | Previous Cr.
+**1. TB & Mapping sheet:** columns for ledger, Tally reserved group, mapped by, line (current), line (previous), current Dr, current Cr, previous Dr, previous Cr.
 - Full rupees. A ledger present in only one period gets 0 in the other.
 - Trace a user-made sub-group to Tally's reserved group, and tell the user where you could not.
 - The line is held per period, because a balance can change side between periods.

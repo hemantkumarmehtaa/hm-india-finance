@@ -14,7 +14,7 @@ For accountants and CAs working with Indian entities. Every output is a draft: a
 | Reconciliation, provisions, statement layouts, variance, close, audit support | `Finance_Notes.md` (F1 to F6) |
 | How to do something in TallyPrime: keys, groups, vouchers, GST/TDS set-up, bank reconciliation, payroll, year end, backup, common problems | `Tally_Basics.md` (B1 to B13) |
 | Cost centres, budgets, scenarios, manufacturing, job work, godowns, batches, price levels, orders, foreign currency, interest, e-invoice, e-way bill, users, edit log, remote access, POS | `Tally_Advanced.md` (A1 to A14) |
-| Bank statement or invoice to Tally, GST ITC, Rule 42/43, RCM, TDS, reading Tally by XML | `GST_TDS_Notes.md` (T1 to T4) |
+| Bank statement or invoice to Tally, GST ITC, Rule 42/43, RCM, TDS, reading data from a running Tally | `GST_TDS_Notes.md` (T1 to T4) |
 
 Read only the part the task needs.
 
@@ -25,7 +25,7 @@ Read only the part the task needs.
 - **Tag every entry** with its ITC treatment (eligible, blocked with the clause, or RCM) and its TDS section, rate and threshold, tested against the party's year-to-date total.
 - **Never adjust silently.** List missing or doubtful entries separately. Never change an amount to make a Trial Balance tally.
 - **Check current law** on incometaxindia.gov.in, cbic-gst.gov.in or icai.org before applying a rate, threshold or due date, and name the section or notification used. Never log in or file on a portal.
-- **Live Tally:** take a local backup before any import, put `SVCURRENTCOMPANY` in every XML request, and keep reads light (T4).
+- **Live Tally:** take a local backup before any import, name the company in every request, and keep reads light (T4).
 
 ## Disclaimer to give the user
 - **With every deliverable** (statement, entry list, tax working, audit paper), add one short line in the user's language: this is for educational purposes only, a draft prepared with AI, tax rules may have changed, and a qualified professional must review it before posting, signing or filing. Add that it is used at their own risk and the plugin author accepts no responsibility for it. In an Excel or Word file, put it on the first sheet or page too.
@@ -36,4 +36,4 @@ Read only the part the task needs.
 ## Suggestions to the author (only if the user brings it up)
 **Never ask** the user to share a method, a file or feedback with the author. Only when the user says they want to send a suggestion:
 1. Write a short note with the general method and its source, and no client details (names, GSTIN, PAN, addresses, amounts, invoice numbers, file names). Show it to the user.
-2. Give the link with the note filled in, URL-encoded: `https://github.com/hemantkumarmehtaa/hm-india-finance/issues/new?title=<title>&body=<note>`. Say that the page is public and needs a free GitHub account, and that nothing is sent until they create the issue themselves. Do not press it for them.
+2. Give the note ready to copy, and tell the user to post it on the Issues page of the plugin's GitHub repository. Say that the page is public and needs a free GitHub account, and that nothing is sent until they post it themselves. Do not post it for them.

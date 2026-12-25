@@ -5,10 +5,10 @@
 The law here was read on the dates shown. Recheck rates and thresholds before relying on them.
 
 ## T1 Workflow: bank statement / invoice copy → Tally
-1. **Confirm the company** loaded in Tally (`SVCURRENTCOMPANY`). Licensed mode is needed, because Educational mode only allows the 1st, 2nd and 31st of a month.
+1. **Confirm the company** loaded in Tally. Licensed mode is needed, because Educational mode only allows the 1st, 2nd and 31st of a month.
 2. **Read the source document.**
    - Text PDF: read it directly.
-   - Scanned PDF or photo: use Windows OCR (PowerShell WinRT Windows.Media.Ocr; no install needed).
+   - Scanned PDF or photo: read it with whatever OCR or image reading the session has, and check every amount against the picture.
    - Excel: read it directly.
    - Mark any amount or GSTIN the OCR is unsure of.
 3. **Extract the data.**
@@ -248,28 +248,16 @@ Do this for every tax period (month), **separately for CGST, SGST/UTGST and IGST
 - Is the rent for land/building or for machinery?
 - Is the expense for the business or personal (ITC + disallowance)?
 
-## T4 Pulling data from Tally by XML (keep requests light)
-Used for any report or return working (e.g. the GSTR-9/9C working).
+## T4 Reading data from a running Tally (keep requests light)
+Use this only when the session can already reach the user's own TallyPrime. Otherwise ask for an Excel export of the Trial Balance, Day Book or ledger.
 
-- **What hangs Tally.** All of these can hang it for 10+ minutes on a company with many years of data:
-  - a Ledger collection with `ClosingBalance` / `OpeningBalance`;
-  - a `$_PrimaryGroup` fetch;
-  - one all-year Voucher collection with a formula FILTER.
-- **If Tally stops responding:** don't keep firing requests, because each timed-out call stays queued. Ask the user to restart Tally (don't kill a Tally the user opened).
-- **Vouchers:** pull them **month by month** with a Voucher collection.
-  - Put `<SVFROMDATE TYPE="Date">20250401</SVFROMDATE><SVTODATE TYPE="Date">20250430</SVTODATE>` in STATICVARIABLES. Without `TYPE="Date"`, Tally ignores the dates and returns the current period.
-  - Fetch only the fields you need: Date, VoucherTypeName, VoucherNumber, Reference, PartyLedgerName, PartyGSTIN, Narration, IsCancelled, IsOptional, AllLedgerEntries.LedgerName/Amount, AllInventoryEntries.StockItemName/Amount/GSTHSNName.
-  - Each month takes under a second.
-- **Day Book export** (`REPORTNAME Day Book`) ignored the date variables and returned only the current date's vouchers. Don't use it for a whole year.
-- **Ledger masters:** use a light fetch (Name, Parent, GSTDutyHead, LedStateName).
-  - **The GSTIN is often only in `LedGSTRegDetails`** (`LEDGSTREGDETAILS.LIST/GSTIN`), not in `PartyGSTIN`.
-  - Groups: fetch Name and Parent, then walk up the tree yourself to find the top group under Primary.
-- **Parsing:**
-  - Strip namespace prefixes (`<UDF:...>`) and invalid control characters (`&#4;` etc.) before parsing the XML.
-  - In Tally XML, **a negative amount = Debit, a positive amount = Credit**.
-
-**Tooling notes**
-- **Excel COM from PowerShell:** variable names are case-insensitive, so `$S` (data) and `$s` (sheet) are the *same* variable. Use distinct names.
-- **Writing values:** write each block as one `object[,]` through `Range.Value2`. Pass dates as `ToOADate()`, then set `NumberFormat`.
+- **Name the company** in every request, so that figures never come from another company that is open.
+- **Give the From and To dates** and check that the first and last voucher dates in the result match. Tally may fall back to its current period without a warning.
+- **Go month by month** for vouchers, and ask only for the fields needed. Do not ask for a full year in one request.
+- **Avoid closing balances for all ledgers** on a company with many years of data. It can hang Tally for several minutes. Use the Trial Balance report instead.
+- **If Tally stops responding,** send nothing more, because requests queue up. Ask the user to restart it; never close it for them.
+- **Party GSTIN** may sit in the ledger's GST registration details and not in the main GSTIN field. Check both before calling it missing.
+- **Signs:** in Tally's XML data a negative amount is a debit and a positive amount is a credit. In an Excel export, go by the Dr and Cr columns.
+- **Groups:** trace each ledger up to its reserved group before mapping.
 
 > T2 and T3 summarise the law as understood in Dec 2026. Rates, thresholds and the Income-tax Act 2025 numbering must be rechecked (CBDT/CBIC notifications) before filing returns. The user makes the final call.
