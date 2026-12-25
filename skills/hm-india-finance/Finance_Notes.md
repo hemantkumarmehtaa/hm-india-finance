@@ -112,7 +112,7 @@ Unbalanced entry, wrong period, Dr/Cr swapped, duplicate, wrong ledger, no rever
 ## F3. Financial statements (Schedule III)
 
 ### Format
-- **Companies:** **Schedule III, Division I** (AS) or **Division II** (Ind AS).
+- **Companies:** **Schedule III, Division I** (AS) or **Division II** (Ind AS; layout in `Formats.md`, section 8).
 - **Non-corporates** (firm, LLP, proprietor): use the ICAI Guidance Note formats: FY 2025-26 for turnover above ₹5 crore, all entities from FY 2026-27 (details in `Statements_Workflow.md`, S2; line order and notes for every entity type in `Formats.md`).
 
 **Balance Sheet (Div I):**
@@ -122,7 +122,7 @@ Unbalanced entry, wrong period, Dr/Cr swapped, duplicate, wrong ledger, no rever
   - current liabilities: short-term borrowings (including current maturities of long-term loans), trade payables (**MSME and others shown separately, with ageing**), other current liabilities, short-term provisions.
 - **Assets:**
   - Non-current assets: PPE and intangible assets (with CWIP ageing), non-current investments, deferred tax asset (net), long-term loans and advances, other non-current assets (including security deposits);
-  - current assets: current investments, inventories, trade receivables (**ageing schedule**), cash and bank balances, short-term loans and advances.
+  - current assets: current investments, inventories, trade receivables (**ageing schedule**), cash and cash equivalents, short-term loans and advances.
 
 **Statement of Profit and Loss:**
 - Revenue from operations, then other income, giving total income.
@@ -132,13 +132,19 @@ Unbalanced entry, wrong period, Dr/Cr swapped, duplicate, wrong ledger, no rever
 **Cash flow (AS 3 / Ind AS 7):**
 - Indirect method: start from PBT, adjust for depreciation, interest and gains/losses, then working capital changes; then investing and financing activities.
 - Required for companies, except a one person company, a small company and a dormant company.
+- **Small company** (sec 2(85)): a private company with paid-up capital up to **₹10 crore and** turnover up to **₹100 crore**, from 1-Dec-2025 (G.S.R. 880(E); earlier ₹4 crore and ₹40 crore). A holding or subsidiary company, a section 8 company and a company governed by a special Act cannot be one. Taken in December 2026 from published reports, not the gazette; confirm on mca.gov.in.
 
 **Additional Schedule III disclosures:**
 - shareholding of promoters;
-- title deeds not in the company's name;
-- ageing of receivables, payables and CWIP;
-- ratios (current ratio, debt-equity, DSCR, ROE, inventory / receivable / payable turnover, net profit ratio, ROCE, ROI), with reasons for any change above 25%;
-- undisclosed income, crypto, benami property, wilful defaulter, struck-off companies, CSR.
+- title deeds not in the company's name; whether a revaluation is based on a registered valuer;
+- loans to promoters, directors, KMP or related parties that are repayable on demand or have no terms;
+- ageing of receivables, payables, CWIP and intangibles under development (unbilled dues separately), and a completion schedule for overdue or over-cost projects;
+- bank borrowings against current assets: whether the quarterly statements given to the bank agree with the books, with a reconciliation if not;
+- borrowings not used for their stated purpose; funds passed on through intermediaries, or received to pass on;
+- charges or satisfactions not registered with the ROC in time; layers of companies beyond the limit; effect of an approved scheme of arrangement;
+- eleven ratios (current, debt-equity, DSCR, ROE, inventory / receivable / payable turnover, **net capital turnover**, net profit, ROCE, ROI), stating what the numerator and denominator include, with reasons for any change above 25%;
+- undisclosed income, crypto, benami property, wilful defaulter, struck-off companies, CSR;
+- any income or expense above 1% of revenue from operations or ₹1,00,000, whichever is higher, shown separately (Division II: ₹10,00,000).
 
 ### Comparison and variance
 - Show the current year, the previous year, and the change in ₹ and %.

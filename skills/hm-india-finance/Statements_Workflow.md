@@ -27,8 +27,8 @@ Line order, captions and note contents for each entity are in `Formats.md`. Read
 | Entity | Format |
 |---|---|
 | Company following AS | Schedule III, Division I |
-| Company following Ind AS | Schedule III, Division II |
-| NBFC following Ind AS | Schedule III, Division III |
+| Company following Ind AS | Schedule III, Division II (`Formats.md`, section 8; the line codes below do not cover it) |
+| NBFC following Ind AS | Schedule III, Division III (layout not in these notes; take it from the Schedule) |
 | LLP | ICAI Guidance Note on Financial Statements of LLPs (Aug 2023) |
 | Partnership, proprietorship, HUF, AOP | ICAI Guidance Note on Financial Statements of Non-Corporate Entities (Aug 2023), unless a law prescribes the entity's own format |
 | Society, trust, other not-for-profit | ICAI Technical Guide on NPO accounting (`Formats.md`, section 7), unless a law prescribes the form |
@@ -148,7 +148,7 @@ Build it in Excel with live formulas, so that a changed ledger or stock figure f
 | TPM | Trade payables: micro and small | CI | Current investments | DEP | Depreciation and amortisation |
 | TPO | Trade payables: others | INV | Inventories | OTH | Other expenses |
 | OCL | Other current liabilities | TR | Trade receivables | PREM | Partners' remuneration (llp/firm only) |
-| STP | Short-term provisions | CASH | Cash and bank | EXC | Exceptional items |
+| STP | Short-term provisions | CASH | Cash and cash equivalents (with other bank balances) | EXC | Exceptional items |
 | | | STLA | Short-term loans and advances | TAXC | Current tax |
 | CUR | Partners' current account (llp only) | OCA | Other current assets | TAXD | Deferred tax |
 | SAM | Share application money (company only) | IUD | Intangible assets under development | TAXE | Tax of earlier years |

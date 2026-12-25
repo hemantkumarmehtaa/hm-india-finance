@@ -2,12 +2,13 @@
 
 > **Tax rules and rates change.** These notes date from December 2026. Check the current law on official sites before relying on them. Drafts only; professional review needed.
 
-Line order and note contents for each format. Captions follow Schedule III (Division I) and the ICAI illustrative formats; confirm the final wording on the official document before signing. Show previous-year figures for every line. Drop lines and notes that are nil in both years.
+Line order and note contents for each format. Sections 2 to 6 follow Schedule III Division I and the ICAI illustrative formats; section 8 covers Division II (Ind AS). Checked in December 2026 against published copies of Schedule III (ICSI e-book, ca2013.com); confirm the final wording on the official document before signing. Show previous-year figures for every line. Drop lines and notes that are nil in both years.
 
 ## 1. Which format
 | Entity | Format | Funds are called | Profit statement |
 |---|---|---|---|
 | Company (AS) | Schedule III, Division I | Shareholders' funds | Statement of Profit and Loss |
+| Company (Ind AS) | Schedule III, Division II (section 8) | Equity: share capital and other equity | Statement of Profit and Loss with other comprehensive income |
 | LLP | ICAI Guidance Note, LLPs | Partners' funds: contribution and current account | Statement of Profit and Loss, with partners' remuneration line |
 | Partnership firm | ICAI Guidance Note, Non-Corporate Entities (NCE) | Owners' funds: capital account per partner | Same, with partners' remuneration line |
 | Proprietor / individual with a business, HUF, AOP | ICAI Guidance Note, NCE | Owners' funds: capital account | Same, without the remuneration line |
@@ -23,14 +24,14 @@ An individual with no business needs a personal statement of affairs, not these 
 
 **Assets**
 1. Non-current: PPE, intangible assets, capital work-in-progress, intangible assets under development, non-current investments, deferred tax assets (net), long-term loans and advances, other non-current assets.
-2. Current: current investments, inventories, trade receivables, cash and bank balances, short-term loans and advances, other current assets.
+2. Current: current investments, inventories, trade receivables, cash and cash equivalents, short-term loans and advances, other current assets.
 
 | Point | Company | LLP and NCE |
 |---|---|---|
 | Trade payables, first line | Micro and small enterprises | Micro, small **and medium** enterprises |
 | Security deposits (long-term) | Other non-current assets | Listed in both loans and advances and other non-current assets; use other non-current assets and stay consistent |
 | Loan part due within 12 months | Short-term borrowings, shown separately | Short-term borrowings |
-| Cash line | Cash and bank balances | Cash and cash equivalents, then other bank balances |
+| Cash line | "Cash and cash equivalents" on the face; earmarked balances, margin money and deposits over 12 months shown separately in the note | Cash and cash equivalents, then other bank balances |
 
 ## 3. Profit and Loss: line order
 1. Revenue from operations; other income; **total income**.
@@ -75,10 +76,13 @@ Also give note 1 (about the entity) and note 2 (significant accounting policies)
 The March 2021 amendment changed Division I. Older copies of Schedule III, including older study material, do not show it:
 - current maturities of long-term borrowings moved to short-term borrowings;
 - security deposits moved to other non-current assets;
-- ageing of trade receivables, trade payables, CWIP and intangibles under development;
-- promoters' shareholding; ratios with reasons for changes above 25%;
-- additional regulatory information (title deeds, benami, wilful defaulter, struck-off companies, use of borrowed funds and others), undisclosed income, CSR and crypto;
+- ageing of trade receivables, trade payables, CWIP and intangibles under development, with **unbilled dues shown separately**; a completion schedule for projects that are overdue or over cost;
+- promoters' shareholding; **eleven ratios** (list in `Finance_Notes.md`, F3) with reasons for changes above 25%;
+- asset reconciliation showing the change due to revaluation when it is 10% or more of the class;
+- additional regulatory information (full checklist in `Finance_Notes.md`, F3), undisclosed income, CSR and crypto;
 - rounding based on **total income**, not turnover.
+
+**Not new, but often missed:** show separately any income or expense item above 1% of revenue from operations or ₹1,00,000, whichever is higher (Division II: 1% or ₹10,00,000).
 
 ## 7. Not-for-profit
 - **Balance Sheet:** sources and application of funds. Funds: unrestricted (corpus, general, designated) and restricted. "Payables" and "Receivables" replace the trade captions.
@@ -110,3 +114,39 @@ Balance Sheet codes for loans, payables, assets and cash are the same as for oth
 - A corpus donation normally goes straight to the corpus fund, not to income. Confirm from the donor's letter.
 - A ledger holding both kinds must be split into two rows.
 - Statutory forms and the income-tax audit report for trusts are separate. This format does not replace them.
+
+## 8. Company following Ind AS (Schedule III, Division II)
+**Periods beginning on or after 1-Apr-2027:** Ind AS 118 replaces Ind AS 1 (G.S.R. 1068(E) of 16-Dec-2026, as reported; the gazette was not opened, so confirm it). Profit or loss is then split into operating, investing, financing, income taxes and discontinued operations, with new subtotals, and the previous year is restated. Check whether Division II has been amended to match before preparing those statements. The layout below is for periods before that.
+
+**A full set has:** Balance Sheet, Statement of Profit and Loss, Statement of Changes in Equity, Cash Flow Statement (Ind AS 7) and notes.
+
+**Balance Sheet (assets come first)**
+1. Non-current assets: PPE; CWIP; investment property; goodwill; other intangible assets; intangibles under development; biological assets other than bearer plants; financial assets (investments, trade receivables, loans, others); deferred tax assets (net); other non-current assets.
+2. Current assets: inventories; financial assets (investments, trade receivables, cash and cash equivalents, other bank balances, loans, others); current tax assets (net); other current assets.
+3. Equity: equity share capital; other equity.
+4. Non-current liabilities: financial liabilities (borrowings, lease liabilities, trade payables, others); provisions; deferred tax liabilities (net); other non-current liabilities.
+5. Current liabilities: financial liabilities (borrowings including current maturities, lease liabilities, trade payables, others); other current liabilities; provisions; current tax liabilities (net).
+
+Trade payables have the same two lines as Division I.
+
+**Statement of Profit and Loss**
+1. Revenue from operations; other income; total income.
+2. Expenses: the same lines as Division I.
+3. Profit before exceptional items and tax; exceptional items; profit before tax. **There are no extraordinary items.**
+4. Tax: current, deferred. Profit from continuing operations; discontinued operations and their tax; profit for the period.
+5. Other comprehensive income (OCI), in two groups, each with its tax: items that will not be reclassified to profit or loss (such as remeasurement of gratuity, equity instruments at FVOCI, revaluation surplus) and items that will be.
+6. Total comprehensive income; basic and diluted EPS for continuing, discontinued and both.
+
+**Statement of Changes in Equity:** equity share capital and each part of other equity (reserves, retained earnings, OCI items), from opening through prior-period errors, restated opening and movements to closing, for both years.
+
+**Main differences from Division I**
+| Point | Division II |
+|---|---|
+| Trade receivables and loans | Good secured, good unsecured, significant increase in credit risk, credit impaired; loss allowance under ECL. The ageing uses the same classes, disputed and undisputed |
+| Security deposits | Other financial assets, when they are financial assets |
+| Preference shares, compound instruments | Equity or liability by substance; redeemable preference shares are normally borrowings |
+| Leases | Right-of-use assets and lease liabilities (Ind AS 116) |
+| Retrospective change or restatement | A third Balance Sheet, at the start of the earliest comparative period |
+| Extra regulatory points | Whether a registered valuer supports the fair value of investment property and any revaluation of PPE, right-of-use assets and intangibles |
+
+**From Tally:** the Trial Balance alone is not enough. Ask for fair values, ECL, lease, effective-interest and actuarial (OCI) workings. The line codes in `Statements_Workflow.md` are for Division I, so map Division II lines separately and list every Ind AS adjustment. Never estimate one silently.
