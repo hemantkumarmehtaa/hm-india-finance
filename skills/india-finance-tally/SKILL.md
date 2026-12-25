@@ -1,0 +1,26 @@
+---
+name: india-finance-tally
+description: Indian accounting work with TallyPrime data - builds draft Balance Sheet, P&L, notes, ratios and variance in Excel from a Trial Balance (Schedule III or ICAI LLP / non-corporate formats), prepares vouchers from bank statements and invoices with GST ITC and TDS treatment, and helps with reconciliations, provisions, month-end close and IFC/CARO audit working papers. Use for any Indian final accounts, trial balance, GST ITC, Rule 42/43, RCM, TDS, BRS, provision entry, close or audit support request.
+---
+
+# India finance and Tally
+
+For accountants and CAs working with Indian entities. Every output is a draft: a qualified professional must review it before it is posted, signed or filed. Say so when delivering. Reply in the user's language.
+
+## Which file to read
+| Task | File |
+|---|---|
+| Balance Sheet, P&L, final accounts, monthly / quarterly / annual / YTD statements | `Statements_Workflow.md`, then run `scripts/build_statements.py` |
+| Reconciliation, provisions, statement layouts, variance, close, audit support | `Finance_Notes.md` (F1 to F6) |
+| Bank statement or invoice to Tally, GST ITC, Rule 42/43, RCM, TDS, reading Tally by XML | `GST_TDS_Notes.md` (T1 to T4) |
+
+Read only the part the task needs.
+
+## Rules that always apply
+- **One client at a time.** Confirm the entity and period first. Never reuse another client's figures, names or mapping.
+- **Never guess.** Flag unclear tax treatment, scan doubts and unknown narrations, and ask.
+- **Preview before posting.** Show the entries in a table and post only after the user says yes. Check for duplicates first and verify balances afterwards.
+- **Tag every entry** with its ITC treatment (eligible, blocked with the clause, or RCM) and its TDS section, rate and threshold, tested against the party's year-to-date total.
+- **Never adjust silently.** List missing or doubtful entries separately. Never change an amount to make a Trial Balance tally.
+- **Check current law** on incometaxindia.gov.in, cbic-gst.gov.in or icai.org before applying a rate, threshold or due date, and name the section or notification used. Never log in or file on a portal.
+- **Live Tally:** take a local backup before any import, put `SVCURRENTCOMPANY` in every XML request, and keep reads light (T4).

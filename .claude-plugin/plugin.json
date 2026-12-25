@@ -1,0 +1,17 @@
+{
+  "name": "hm-india-finance",
+  "displayName": "HM India Finance",
+  "version": "1.0.0",
+  "description": "Draft Indian financial statements from a Tally Trial Balance, plus GST ITC, TDS, reconciliation, close and audit working papers.",
+  "author": {
+    "name": "HM"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "india",
+    "accounting",
+    "gst",
+    "tds",
+    "schedule-iii"
+  ]
+}
