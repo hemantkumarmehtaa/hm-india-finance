@@ -86,3 +86,27 @@ The March 2021 amendment changed Division I. Older copies of Schedule III, inclu
 - **Income and Expenditure:** each year in three columns: unrestricted, restricted, total. Income: donations and grants, fees from services, sale of goods, other income. Expenses: materials consumed or distributed, donations paid, employee benefits, depreciation, finance costs, religious / charitable, other. Then the transfers to and from funds.
 - Every ledger needs a fund tag. Ask which receipts are restricted; never guess.
 - A section 8 company follows Schedule III.
+
+**Line codes and mapping**
+
+| Code | Line | Usual Tally source |
+|---|---|---|
+| COR / GEN / DES | Corpus / general / designated funds (unrestricted) | Capital Account, Reserves & Surplus; Profit & Loss A/c to GEN |
+| RST | Restricted funds | Earmarked, project or grant fund ledgers |
+| DON | Donations and grants | Donation, grant, contribution, CSR receipts |
+| FEE | Fees from services | Direct incomes, tuition, subscription, membership |
+| SAL / OI | Sale of goods / other income | Sales Accounts / interest, dividend, rent and other indirect incomes |
+| MAT | Materials consumed or distributed | Purchases, plus opening less closing stock |
+| DPD | Donations or contributions paid | Donation or grant given |
+| EMP, DEP, FIN | Employee cost, depreciation, finance cost | By ledger name |
+| REL | Religious / charitable expenses | Relief, scholarship, medical camp, festival, food distribution |
+| OTH, EXC, XO, TAX | Other, exceptional, extraordinary, income tax if any | Rest |
+
+Balance Sheet codes for loans, payables, assets and cash are the same as for other entities. There are no deferred tax or trade captions.
+
+**Fund rules**
+- Tag each income and expense ledger **U** (unrestricted) or **R** (restricted). Restricted means the donor or grant fixed the purpose. An amount the trustees set aside themselves is designated, not restricted.
+- Unrestricted surplus goes to general funds, less any transfer to designated funds. Restricted surplus is carried to restricted funds.
+- A corpus donation normally goes straight to the corpus fund, not to income. Confirm from the donor's letter.
+- A ledger holding both kinds must be split into two rows.
+- Statutory forms and the income-tax audit report for trusts are separate. This format does not replace them.

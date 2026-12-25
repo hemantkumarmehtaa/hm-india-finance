@@ -132,6 +132,8 @@ Build it in Excel with live formulas, so that a changed ledger or stock figure f
 
 **6. Checks sheet:** TB difference, Balance Sheet difference, unmapped ledgers, notes against statements, cash flow closing balance. Recalculate and confirm every row is nil before delivering. If one is not, say so.
 
+**Trust, society or other not-for-profit:** use the same steps with the NPO layout, codes and fund rules in `Formats.md`, section 7. Add a Fund column (U or R) to the TB sheet and include it in the SUMIFS, so that Income and Expenditure has unrestricted, restricted and total columns for each year. Add a fund movement sheet: opening, received, utilised, transfers, closing. Ask for the fund tags; never guess. Add two checks: surplus fully carried to funds, and fund closing against the Balance Sheet.
+
 ### Line codes
 
 | Balance Sheet: equity and liabilities | | Balance Sheet: assets | | P&L | |
