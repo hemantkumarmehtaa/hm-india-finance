@@ -13,6 +13,7 @@ For accountants and CAs working with Indian entities. Every output is a draft: a
 | Balance Sheet, P&L, final accounts, monthly / quarterly / annual / YTD statements | `Formats.md` for the entity's format, then `Statements_Workflow.md` (S8 has the workbook design) |
 | Reconciliation, provisions, statement layouts, variance, close, audit support | `Finance_Notes.md` (F1 to F6) |
 | How to do something in TallyPrime: keys, groups, vouchers, GST/TDS set-up, bank reconciliation, payroll, year end, backup, common problems | `Tally_Basics.md` (B1 to B13) |
+| Cost centres, budgets, scenarios, manufacturing, job work, godowns, batches, price levels, orders, foreign currency, interest, e-invoice, e-way bill, users, edit log, remote access, POS | `Tally_Advanced.md` (A1 to A14) |
 | Bank statement or invoice to Tally, GST ITC, Rule 42/43, RCM, TDS, reading Tally by XML | `GST_TDS_Notes.md` (T1 to T4) |
 
 Read only the part the task needs.
