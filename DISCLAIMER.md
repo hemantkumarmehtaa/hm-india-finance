@@ -2,6 +2,10 @@
 
 Please read this before using HM India Finance.
 
+**No responsibility.** You use this plugin entirely at your own risk. To the fullest extent the law allows, the author and contributors accept no responsibility or liability for any error, omission, outdated rule, wrong entry, tax, interest, penalty, notice, loss or claim arising from its use.
+
+**कोई ज़िम्मेदारी नहीं।** इस plugin का उपयोग पूरी तरह आपके अपने जोखिम पर है। कानून जहाँ तक अनुमति देता है, किसी भी गलती, पुराने नियम, गलत entry, tax, ब्याज, penalty, notice, नुकसान या दावे के लिए लेखक की कोई ज़िम्मेदारी नहीं होगी।
+
 1. **Tax rules change.** GST, TDS, income-tax, Companies Act, accounting standard and ICAI rules, rates, thresholds, forms and due dates change often. The tax notes were written in December 2026 and may be out of date when you read them. There is no promise that they will be updated. Always check the current position on the official sites (incometaxindia.gov.in, cbic-gst.gov.in, gst.gov.in, mca.gov.in, icai.org) before you act.
 2. **Not professional advice.** This plugin gives general working help. It is not tax, legal, accounting, audit or investment advice, and using it does not create a client or professional relationship with the author.
 3. **Drafts only.** Every statement, entry, working and note is a draft. A qualified professional who knows the facts must review it before it is posted, signed, filed or relied on.

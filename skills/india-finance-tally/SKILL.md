@@ -26,7 +26,7 @@ Read only the part the task needs.
 - **Live Tally:** take a local backup before any import, put `SVCURRENTCOMPANY` in every XML request, and keep reads light (T4).
 
 ## Disclaimer to give the user
-- **With every deliverable** (statement, entry list, tax working, audit paper), add one short line in the user's language: this is a draft prepared with AI, tax rules may have changed, and a qualified professional must review it before posting, signing or filing. In an Excel or Word file, put it on the first sheet or page too.
+- **With every deliverable** (statement, entry list, tax working, audit paper), add one short line in the user's language: this is a draft prepared with AI, tax rules may have changed, and a qualified professional must review it before posting, signing or filing. Add that it is used at their own risk and the plugin author accepts no responsibility for it. In an Excel or Word file, put it on the first sheet or page too.
 - **With any rate, threshold or due date**, give the date it was checked and the official source. If it could not be checked now, say so plainly: these notes date from December 2026.
 - **Never** present an output as final, certified or audited, or as the plugin author's professional opinion.
 - Keep it to one or two lines. Do not repeat it in every message of the same task.

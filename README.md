@@ -18,10 +18,14 @@ The plugin contains only written instructions. It has no scripts, no server and 
 See the [Privacy policy](PRIVACY.md).
 
 ## Disclaimer
+**No responsibility.** You use this plugin entirely at your own risk. To the fullest extent the law allows, the author and contributors accept no responsibility or liability for any error, omission, outdated rule, wrong entry, tax, interest, penalty, notice, loss or claim arising from its use.
+
+**कोई ज़िम्मेदारी नहीं।** इस plugin का उपयोग पूरी तरह आपके अपने जोखिम पर है। कानून जहाँ तक अनुमति देता है, किसी भी गलती, पुराने नियम, गलत entry, tax, ब्याज, penalty, notice, नुकसान या दावे के लिए लेखक की कोई ज़िम्मेदारी नहीं होगी।
+
 - **Tax rules change often.** The tax notes were written in December 2026 and may be out of date. Check current rates, thresholds and due dates on official sites before acting.
 - **Drafts, not advice.** Outputs are not tax, legal, accounting or audit advice. A qualified professional must review them before posting, signing or filing.
 - **AI can make mistakes.** Check every figure against your records. You are responsible for your books and filings.
-- **No warranty.** Free and "as is". To the extent the law allows, the author is not liable for loss from its use.
+- **No warranty.** Free and "as is".
 - **Independent.** Not affiliated with or endorsed by ICAI, any government department, Tally Solutions or Anthropic. Tally and TallyPrime are trademarks of their owner.
 
 Read the full [Disclaimer](DISCLAIMER.md).
