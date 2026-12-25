@@ -143,7 +143,7 @@ Do this for every tax period (month), **separately for CGST, SGST/UTGST and IGST
 - **Example:** common machine with ITC ₹1,80,000 → Tm = ₹3,000 per month; with E/F = 0.20, Te = **₹600 per month** added to liability, for 60 months.
 
 **In Tally**
-- **Booking reversals:** record the Rule 42/43 reversals with a Journal using *Stat Adjustment* (Ctrl+J): Nature = **Reversal of Input Tax Credit** / ITC under Rule 42 or 43, debiting the expense and crediting the GST ledgers.
+- **Booking reversals:** record the Rule 42/43 reversals with a Journal using *Stat Adjustment* (Alt+J): Nature = **Reversal of Input Tax Credit** / ITC under Rule 42 or 43, debiting the expense and crediting the GST ledgers.
 - **Inputs for the formula:** take E and F from the GSTR-3B / GSTR-1 turnover figures in Tally (exempt, nil-rated, non-GST and taxable outward).
 
 **Other reversals and cases**

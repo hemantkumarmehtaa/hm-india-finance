@@ -1,6 +1,6 @@
 ---
 name: india-finance-tally
-description: Indian accounting work with TallyPrime data - builds draft Balance Sheet, P&L, notes, ratios and variance in Excel from a Trial Balance (Schedule III or ICAI LLP / non-corporate formats), prepares vouchers from bank statements and invoices with GST ITC and TDS treatment, and helps with reconciliations, provisions, month-end close and IFC/CARO audit working papers. Use for any Indian final accounts, trial balance, GST ITC, Rule 42/43, RCM, TDS, BRS, provision entry, close or audit support request.
+description: Indian accounting work with TallyPrime data - builds draft Balance Sheet, P&L, notes, ratios and variance in Excel from a Trial Balance (Schedule III or ICAI LLP / non-corporate formats), prepares vouchers from bank statements and invoices with GST ITC and TDS treatment, answers TallyPrime how-to questions, and helps with reconciliations, provisions, month-end close and IFC/CARO audit working papers. Use for any TallyPrime how-to, Indian final accounts, trial balance, GST ITC, Rule 42/43, RCM, TDS, BRS, provision entry, close or audit support request.
 ---
 
 # India finance and Tally
@@ -12,6 +12,7 @@ For accountants and CAs working with Indian entities. Every output is a draft: a
 |---|---|
 | Balance Sheet, P&L, final accounts, monthly / quarterly / annual / YTD statements | `Formats.md` for the entity's format, then `Statements_Workflow.md` (S8 has the workbook design) |
 | Reconciliation, provisions, statement layouts, variance, close, audit support | `Finance_Notes.md` (F1 to F6) |
+| How to do something in TallyPrime: keys, groups, vouchers, GST/TDS set-up, bank reconciliation, payroll, year end, backup, common problems | `Tally_Basics.md` (B1 to B13) |
 | Bank statement or invoice to Tally, GST ITC, Rule 42/43, RCM, TDS, reading Tally by XML | `GST_TDS_Notes.md` (T1 to T4) |
 
 Read only the part the task needs.
