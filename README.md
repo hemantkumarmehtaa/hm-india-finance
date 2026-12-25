@@ -1,5 +1,7 @@
 # HM India Finance (for Tally users)
 
+> For educational purposes only. Not professional advice. See the disclaimer below.
+
 Helps accountants and Chartered Accountants in India turn Tally data into draft accounts and working papers.
 
 ## What it does
@@ -18,7 +20,11 @@ The plugin contains only written instructions. It has no scripts, no server and 
 See the [Privacy policy](PRIVACY.md).
 
 ## Disclaimer
+**For educational purposes only.** This plugin is meant for learning and practice. It is not meant to be relied on for actual filings, audits, client work or decisions without independent checking by a qualified professional.
+
 **No responsibility.** You use this plugin entirely at your own risk. To the fullest extent the law allows, the author and contributors accept no responsibility or liability for any error, omission, outdated rule, wrong entry, tax, interest, penalty, notice, loss or claim arising from its use.
+
+**केवल शैक्षिक उद्देश्य के लिए।** यह plugin सीखने और अभ्यास के लिए है। असली filing, audit, client के काम या किसी निर्णय के लिए, योग्य professional की स्वतंत्र जाँच के बिना, इस पर निर्भर न रहें।
 
 **कोई ज़िम्मेदारी नहीं।** इस plugin का उपयोग पूरी तरह आपके अपने जोखिम पर है। कानून जहाँ तक अनुमति देता है, किसी भी गलती, पुराने नियम, गलत entry, tax, ब्याज, penalty, notice, नुकसान या दावे के लिए लेखक की कोई ज़िम्मेदारी नहीं होगी।
 
