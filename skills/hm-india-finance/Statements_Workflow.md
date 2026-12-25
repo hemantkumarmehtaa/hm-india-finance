@@ -27,7 +27,7 @@ Line order, captions and note contents for each entity are in `Formats.md`. Read
 | Entity | Format |
 |---|---|
 | Company following AS | Schedule III, Division I |
-| Company following Ind AS | Schedule III, Division II (`Formats.md`, section 8; the line codes below do not cover it) |
+| Company following Ind AS | Schedule III, Division II (`Formats.md`, section 8; the line list below does not cover it) |
 | NBFC following Ind AS | Schedule III, Division III (layout not in these notes; take it from the Schedule) |
 | LLP | ICAI Guidance Note on Financial Statements of LLPs (Aug 2023) |
 | Partnership, proprietorship, HUF, AOP | ICAI Guidance Note on Financial Statements of Non-Corporate Entities (Aug 2023), unless a law prescribes the entity's own format |
@@ -56,15 +56,15 @@ Accounting Standards apply separately from these notes, so the relaxation did no
 
 ## S3. Get the figures from Tally
 1. Confirm the company and period (see SKILL.md: one client at a time, light reads).
-2. Export the Trial Balance: Display More Reports > Trial Balance, ledger-wise, for each period. If reading from a running Tally, follow `GST_TDS_Notes.md` T4 (negative = Dr).
+2. Take the ledger-wise Trial Balance for each period from Tally (Display More Reports, then Trial Balance). If reading from a running Tally, follow `GST_TDS_Notes.md` T4 (negative = Dr).
 3. Check total Dr = total Cr. Do not continue on a TB that does not tally.
 4. Check stock: a Tally TB often shows *opening* stock. Ask for the closing stock at both period ends and enter it on the Inputs sheet. Treat the TB figure as closing only when that is confirmed.
 5. Use the TB **before** the year-end transfer of profit, with income and expense ledgers still open.
-6. Never change an amount to make the TB tally.
+6. Never change an amount so that the TB tallies.
 7. Check that the opening balances match last year's signed closing balances. List any difference.
 
 ## S4. Map and build
-1. Make a mapping sheet: from ledger to Tally group, statement line and note number. Every ledger must be mapped; show an "Unmapped" total, which must be nil.
+1. Prepare a mapping sheet: from ledger to Tally group, statement line and note number. Every ledger must be mapped; show an "Unmapped" total, which must be nil.
 2. Watch for ledgers in the wrong group, debtors with credit balances, creditors with debit balances, suspense balances and negative cash. Regroup for presentation only and list each regrouping.
 3. Build the P&L, then the Balance Sheet, with formulas linked to the mapped TB.
 4. Regroup last year's figures where this year's classification changed, and say so.
@@ -82,7 +82,7 @@ Give a table with these columns: item, why it looks missing, estimated amount (i
 - Default flag: more than 10% **and** more than ₹1 lakh. Change the limit to suit the client's size and state the limit used.
 - Mark each change favourable or adverse by its effect on profit: higher income is favourable, higher expense is adverse.
 - In the write-up, show margin changes in percentage points. The Ratios sheet shows the relative change, because the Schedule III 25% test is on the ratio itself.
-- Find the driver as in F4: volume, price, mix, new/discontinued, one-time, timing, forex. If the books don't show the reason, write "reason to be confirmed" and ask. Never invent one.
+- Identify the driver as in F4: volume, price, mix, new/discontinued, one-time, timing, forex. If the books don't show the reason, write "reason to be confirmed" and ask. Never invent one.
 
 | Metric | Formula |
 |---|---|
@@ -122,7 +122,7 @@ Build it in Excel with live formulas, so that a changed ledger or stock figure f
 
 **2. Inputs sheet:** presentation divisor (1,00,000 for lakhs), variance limits, and closing stock at both dates.
 
-**3. Statements:** each line = SUMIFS of its line code on the TB sheet, divided by the divisor. Liabilities and income are Cr - Dr; assets and expenses are Dr - Cr.
+**3. Statements:** each line is a SUMIFS on its line name in the TB sheet, divided by the divisor. Liabilities and income are Cr - Dr; assets and expenses are Dr - Cr.
 - **Stock:** when the TB shows opening stock, change in inventories = opening - closing, and the Balance Sheet shows the closing figure from Inputs.
 - **Profit:** add the P&L profit to reserves (company), partners' current account (LLP) or capital (others) by formula. For firms and LLPs, split it partner by partner in the capital note.
 
@@ -132,51 +132,38 @@ Build it in Excel with live formulas, so that a changed ledger or stock figure f
 
 **6. Checks sheet:** TB difference, Balance Sheet difference, unmapped ledgers, notes against statements, cash flow closing balance. Recalculate and confirm every row is nil before delivering. If one is not, say so.
 
-**Trust, society or other not-for-profit:** use the same steps with the NPO layout, codes and fund rules in `Formats.md`, section 7. Add a Fund column (U or R) to the TB sheet and include it in the SUMIFS, so that Income and Expenditure has unrestricted, restricted and total columns for each year. Add a fund movement sheet: opening, received, utilised, transfers, closing. Ask for the fund tags; never guess. Add two checks: surplus fully carried to funds, and fund closing against the Balance Sheet.
+**Trust, society or other not-for-profit:** use the same steps with the NPO layout, lines and fund rules in `Formats.md`, section 7. Add a Fund column (U or R) to the TB sheet and include it in the SUMIFS, so that Income and Expenditure has unrestricted, restricted and total columns for each year. Add a fund movement sheet: opening, received, utilised, transfers, closing. Ask for the fund tags; never guess. Add two checks: surplus fully carried to funds, and fund closing against the Balance Sheet.
 
-### Line codes
+### Statement lines
+Use the line names themselves as the mapping labels, spelled the same way on every sheet.
 
-| Balance Sheet: equity and liabilities | | Balance Sheet: assets | | P&L | |
-|---|---|---|---|---|---|
-| CAP | Share capital / LLP contribution / owners' capital | PPE | Property, plant and equipment | REV | Revenue from operations |
-| RES | Reserves and surplus | INT | Intangible assets | OI | Other income |
-| LTB | Long-term borrowings | CWIP | Capital work-in-progress | MAT | Cost of materials consumed |
-| DTL | Deferred tax liability | NCI | Non-current investments | PUR | Purchases of stock-in-trade |
-| OLTL | Other long-term liabilities | DTA | Deferred tax asset | CHG | Changes in inventories |
-| LTP | Long-term provisions | LTLA | Long-term loans and advances | EMP | Employee benefits |
-| STB | Short-term borrowings | ONCA | Other non-current assets | FIN | Finance costs |
-| TPM | Trade payables: micro and small | CINV | Current investments | DEP | Depreciation and amortisation |
-| TPO | Trade payables: others | INV | Inventories | OTH | Other expenses |
-| OCL | Other current liabilities | TREC | Trade receivables | PREM | Partners' remuneration (llp/firm only) |
-| STP | Short-term provisions | CASH | Cash and cash equivalents (with other bank balances) | EXC | Exceptional items |
-| | | STLA | Short-term loans and advances | TAXC | Current tax |
-| CUR | Partners' current account (llp only) | OCA | Other current assets | TAXD | Deferred tax |
-| SAM | Share application money (company only) | IUD | Intangible assets under development | TAXE | Tax of earlier years |
-| | | | | XO | Extraordinary items |
+- **Equity and liabilities:** share capital (or contribution, or owners' capital); partners' current account (LLP); share application money (company); reserves and surplus; long-term borrowings; deferred tax liability; other long-term liabilities; long-term provisions; short-term borrowings; trade payables to micro and small enterprises; trade payables to others; other current liabilities; short-term provisions.
+- **Assets:** property, plant and equipment; intangible assets; capital work-in-progress; intangible assets under development; non-current investments; deferred tax asset; long-term loans and advances; other non-current assets; current investments; inventories; trade receivables; cash and cash equivalents (with other bank balances); short-term loans and advances; other current assets.
+- **Profit and loss:** revenue from operations; other income; cost of materials consumed; purchases of stock-in-trade; changes in inventories; employee benefits; finance costs; depreciation and amortisation; other expenses; partners' remuneration (LLP and firm); exceptional items; extraordinary items; current tax; tax of earlier years; deferred tax.
 
 ### Mapping rules
-| Tally group | Line |
+| Tally group | Statement line |
 |---|---|
-| Capital Account | CAP; an LLP partner's current account to CUR |
-| Reserves & Surplus, Profit & Loss A/c | RES |
-| Secured Loans, Unsecured Loans | LTB; move the part due within 12 months to STB |
-| Bank OD A/c | STB |
-| Sundry Creditors | TPO; micro and small enterprises to TPM |
-| Current Liabilities, Duties & Taxes | OCL |
-| Provisions | STP |
-| Fixed Assets | PPE; intangibles to INT, capital work-in-progress to CWIP |
-| Investments | NCI; current ones to CINV |
-| Stock-in-Hand | INV |
-| Sundry Debtors | TREC |
-| Bank Accounts, Cash-in-Hand | CASH |
-| Deposits (Asset) | ONCA; bank fixed deposits to CASH or by maturity |
-| Loans & Advances (Asset) | STLA |
-| Current Assets | OCA |
-| Sales Accounts, Direct Incomes | REV |
-| Indirect Incomes | OI |
-| Purchase Accounts | PUR; raw materials to MAT |
-| Direct and Indirect Expenses | OTH, except the ledgers below |
+| Capital Account | Share or owners' capital; an LLP partner's current account goes to its own line |
+| Reserves & Surplus, Profit & Loss A/c | Reserves and surplus |
+| Secured Loans, Unsecured Loans | Long-term borrowings; the part due within 12 months goes to short-term borrowings |
+| Bank overdraft and cash credit | Short-term borrowings |
+| Sundry Creditors | Trade payables to others; micro and small enterprises on their own line |
+| Current Liabilities, Duties & Taxes | Other current liabilities |
+| Provisions | Short-term provisions |
+| Fixed Assets | Property, plant and equipment; intangibles and work-in-progress on their own lines |
+| Investments | Non-current investments; current ones on their own line |
+| Stock-in-Hand | Inventories |
+| Sundry Debtors | Trade receivables |
+| Bank Accounts, Cash-in-Hand | Cash and cash equivalents |
+| Deposits (Asset) | Other non-current assets; bank fixed deposits go to cash and bank, or by maturity |
+| Loans & Advances (Asset) | Short-term loans and advances |
+| Current Assets | Other current assets |
+| Sales Accounts, Direct Incomes | Revenue from operations |
+| Indirect Incomes | Other income |
+| Purchase Accounts | Purchases of stock-in-trade; raw materials go to cost of materials consumed |
+| Direct and Indirect Expenses | Other expenses, except the ledgers below |
 
-- **By ledger name (review each):** salary, wages, bonus, PF, ESI to EMP; depreciation to DEP; loan interest and interest on partners' capital to FIN; partners' remuneration to PREM; income tax to TAXC; deferred tax to TAXD. Interest on late GST, TDS or income tax stays in OTH.
-- **Opposite-side balances, for presentation only:** debtors in credit to OCL; creditors in debit and GST/TDS in debit to STLA; overdrawn banks to STB. List each one on the Regrouping sheet.
+- **By ledger name (review each):** salary, wages, bonus, PF and ESI are employee benefits; depreciation has its own line; loan interest and interest on partners' capital are finance costs; partners' remuneration, income tax and deferred tax have their own lines. Interest on late GST, TDS or income tax stays in other expenses.
+- **Opposite-side balances, for presentation only:** debtors in credit go to other current liabilities; creditors in debit and GST or TDS in debit go to short-term loans and advances; overdrawn banks go to short-term borrowings. List each one on the Regrouping sheet.
 - Anything else is "Unmapped" until the user confirms it.

@@ -106,7 +106,7 @@ The March 2021 amendment changed Division I. Older copies of Schedule III, inclu
 | REL | Religious / charitable expenses | Relief, scholarship, medical camp, festival, food distribution |
 | OTH, EXC, XO, TAX | Other, exceptional, extraordinary, income tax if any | Rest |
 
-Balance Sheet codes for loans, payables, assets and cash are the same as for other entities. There are no deferred tax or trade captions.
+For loans, payables, assets and cash, use the same line names as for other entities. There are no deferred tax or trade captions.
 
 **Fund rules**
 - Tag each income and expense ledger **U** (unrestricted) or **R** (restricted). Restricted means the donor or grant fixed the purpose. An amount the trustees set aside themselves is designated, not restricted.
@@ -149,4 +149,4 @@ Trade payables have the same two lines as Division I.
 | Retrospective change or restatement | A third Balance Sheet, at the start of the earliest comparative period |
 | Extra regulatory points | Whether a registered valuer supports the fair value of investment property and any revaluation of PPE, right-of-use assets and intangibles |
 
-**From Tally:** the Trial Balance alone is not enough. Ask for fair values, ECL, lease, effective-interest and actuarial (OCI) workings. The line codes in `Statements_Workflow.md` are for Division I, so map Division II lines separately and list every Ind AS adjustment. Never estimate one silently.
+**From Tally:** the Trial Balance alone is not enough. Ask for fair values, ECL, lease, effective-interest and actuarial (OCI) workings. The line list in `Statements_Workflow.md` is for Division I, so map Division II lines separately and list every Ind AS adjustment. Never estimate one silently.
