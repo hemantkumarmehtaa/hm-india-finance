@@ -1,6 +1,6 @@
 # Financial statements workflow (Indian entities, from Tally)
 
-Use this to prepare statements for a client and period. The line-item layouts are in F3 of `Finance_Notes.md` and the variance method is in F4. This file gives the steps, the format to choose, and the output. The workbook is built by `scripts/build_statements.py` (S8); do not build it by hand unless the script cannot be run. Indian entities only. Process only, no client data. Every output is a draft for the CA to review.
+Use this to prepare statements for a client and period. The line-item layouts are in F3 of `Finance_Notes.md` and the variance method is in F4. This file gives the steps, the format to choose, and the output. S8 describes the workbook to build.
 
 ## S1. Settle the request first
 - **Entity:** legal name and type (company, LLP, partnership, proprietorship, trust/society). The type decides the format (S2).
@@ -52,7 +52,7 @@ Accounting Standards apply separately from these notes, so the relaxation did no
 1. Confirm the company and period (see SKILL.md: one client at a time, light reads).
 2. Export the Trial Balance: Display More Reports > Trial Balance, ledger-wise, for each period. If reading by XML, follow `GST_TDS_Notes.md` T4 (negative = Dr).
 3. Check total Dr = total Cr. Do not continue on a TB that does not tally.
-4. Check stock: a Tally TB often shows *opening* stock. Ask for the closing stock at both period ends and pass it to the script. Treat the TB figure as closing only when that is confirmed.
+4. Check stock: a Tally TB often shows *opening* stock. Ask for the closing stock at both period ends and enter it on the Inputs sheet. Treat the TB figure as closing only when that is confirmed.
 5. Use the TB **before** the year-end transfer of profit, with income and expense ledgers still open.
 6. Never change an amount to make the TB tally.
 7. Check that the opening balances match last year's signed closing balances. List any difference.
@@ -64,7 +64,7 @@ Accounting Standards apply separately from these notes, so the relaxation did no
 4. Regroup last year's figures where this year's classification changed, and say so.
 5. **Cash flow (indirect):** only with both balance sheets. First check whether it is required (F3). Closing cash must equal the balance sheet.
 
-The script does steps 1 to 3 and 5 from the TB and map file. Changes are on its Variance sheet. It has no budget columns: with a budget, add them by hand or use F4.
+Show changes on the Variance sheet. With a budget, add budget and budget variance columns.
 
 ## S5. Look for missing entries: list, never adjust silently
 Check whether the period has: depreciation, salary/PF/ESI and other expense provisions, interest accrued, prepaid, doubtful debts, stock write-down, forex restatement, current and deferred tax, current maturities of loans, and GST/TDS balances that do not match returns.
@@ -105,30 +105,28 @@ For companies, also give the Schedule III ratios, explaining any that moved more
 
 **In the reply:** profit and the main reason it moved, flagged variances, pending entries, and questions for the client. Mark the file "Draft - subject to CA review".
 
-## S8. Run the script
-**TB file** (.xlsx or .csv), headers in row 1: `ledger, group, cur_dr, cur_cr, prev_dr, prev_cr`.
-- Both periods go in one sheet. A ledger present in only one period gets 0 in the other.
-- `group` is Tally's **reserved** group (Sundry Debtors, Indirect Expenses, Duties & Taxes). Trace a user-made sub-group to its reserved group, and tell the user where you could not.
+## S8. Build the workbook
+Build it in Excel with live formulas, so that a changed ledger or stock figure flows through. Use whatever spreadsheet tools the session has.
 
-**Map file** (`map.csv`, columns `ledger,line`), for what groups cannot show: loan part due within 12 months (STB), micro and small creditors (TPM), intangibles, CWIP, raw material purchases (MAT), tax, deferred tax, exceptional items.
-- A map entry fixes the line for both periods and turns off automatic regrouping for that ledger.
-- If one ledger covers two lines, split it into two rows in the working copy of the TB and tell the user.
+**1. TB & Mapping sheet:** Ledger | Tally reserved group | Mapped by | Line (current) | Line (previous) | Current Dr | Current Cr | Previous Dr | Previous Cr.
+- Full rupees. A ledger present in only one period gets 0 in the other.
+- Trace a user-made sub-group to Tally's reserved group, and tell the user where you could not.
+- The line is held per period, because a balance can change side between periods.
+- If one ledger covers two lines, split it into two rows and tell the user.
 
-```
-pip install openpyxl   # if missing
-python3 scripts/build_statements.py tb.xlsx "Entity FS FY 2025-26.xlsx" \
-  --entity "Name" --type company|llp|firm|proprietor|other \
-  --current "31 March 2026" --previous "31 March 2025" \
-  --closing-stock 750000 600000 --map map.csv --unit lakhs --cashflow
-```
-- `--unit`: rupees, thousands, lakhs (default) or crores. Check the rounding rule in S2.
-- `--closing-stock`: current then previous, in rupees. Omit it only when the TB stock figure is confirmed as closing.
-- `--pct`, `--amount`: variance limits (S6).
-- `--cashflow`: only when the previous column is the balance sheet at the **start** of the current period (normally annual). Never for YTD against last year's YTD. The result is a working draft from balance movements.
+**2. Inputs sheet:** presentation divisor (1,00,000 for lakhs), variance limits, and closing stock at both dates.
 
-The script stops if the TB does not tally. It prints unmapped ledgers, ledgers mapped by name, and pending items: settle the first two and rerun. Then recalculate the workbook (e.g. LibreOffice headless), confirm every row of the Checks sheet is OK, and fill Driver and Action on the Variance sheet.
+**3. Statements:** each line = SUMIFS of its line code on the TB sheet, divided by the divisor. Liabilities and income are Cr - Dr; assets and expenses are Dr - Cr.
+- **Stock:** when the TB shows opening stock, change in inventories = opening - closing, and the Balance Sheet shows the closing figure from Inputs.
+- **Profit:** add the P&L profit to reserves (company) or capital (others) by formula. For firms and LLPs, split it partner by partner in the capital note.
 
-### Line codes for map.csv
+**4. Notes, Ratios, Variance:** Notes list the ledgers behind each line and total to it. Ratios and Variance are formulas on the statements (S6). If ratios use closing balances, say so; the Schedule III note needs averages.
+
+**5. Cash Flow:** only when the previous column is the balance sheet at the **start** of the current period (normally annual). Never for YTD against last year's YTD. Built from balance movements it is a working draft: separate interest income, asset sales and capital creditors before use.
+
+**6. Checks sheet:** TB difference, Balance Sheet difference, unmapped ledgers, notes against statements, cash flow closing balance. Recalculate and confirm every row is nil before delivering. If one is not, say so.
+
+### Line codes
 
 | Balance Sheet: equity and liabilities | | Balance Sheet: assets | | P&L | |
 |---|---|---|---|---|---|
@@ -146,7 +144,29 @@ The script stops if the TB does not tally. It prints unmapped ledgers, ledgers m
 | | | STLA | Short-term loans and advances | TAXC | Current tax |
 | | | OCA | Other current assets | TAXD | Deferred tax |
 
-### What the script does by itself
-- Expense ledgers with names like salary, PF, depreciation, interest, income tax or partner remuneration go to their own lines. These are marked "Ledger name (review)" in the mapping sheet.
-- Balances on the opposite side are regrouped for presentation: debtors in credit, creditors in debit, GST/TDS in debit, overdrawn banks. Each one is listed on the Regrouping sheet.
-- The current period's profit is added to reserves (company) or capital (others) through a formula. For firms and LLPs, split it partner by partner in the capital note.
+### Mapping rules
+| Tally group | Line |
+|---|---|
+| Capital Account | CAP |
+| Reserves & Surplus, Profit & Loss A/c | RES (company) or CAP (others) |
+| Secured Loans, Unsecured Loans | LTB; move the part due within 12 months to STB |
+| Bank OD A/c | STB |
+| Sundry Creditors | TPO; micro and small enterprises to TPM |
+| Current Liabilities, Duties & Taxes | OCL |
+| Provisions | STP |
+| Fixed Assets | PPE; intangibles to INT, capital work-in-progress to CWIP |
+| Investments | NCI; current ones to CI |
+| Stock-in-Hand | INV |
+| Sundry Debtors | TR |
+| Bank Accounts, Cash-in-Hand | CASH |
+| Deposits (Asset) | LTLA |
+| Loans & Advances (Asset) | STLA |
+| Current Assets | OCA |
+| Sales Accounts, Direct Incomes | REV |
+| Indirect Incomes | OI |
+| Purchase Accounts | PUR; raw materials to MAT |
+| Direct and Indirect Expenses | OTH, except the ledgers below |
+
+- **By ledger name (review each):** salary, wages, bonus, PF, ESI to EMP; depreciation to DEP; loan interest to FIN; partners' remuneration and interest on capital to PREM; income tax to TAXC; deferred tax to TAXD. Interest on late GST, TDS or income tax stays in OTH.
+- **Opposite-side balances, for presentation only:** debtors in credit to OCL; creditors in debit and GST/TDS in debit to STLA; overdrawn banks to STB. List each one on the Regrouping sheet.
+- Anything else is "Unmapped" until the user confirms it.
