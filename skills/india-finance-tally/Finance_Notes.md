@@ -113,15 +113,15 @@ Unbalanced entry, wrong period, Dr/Cr swapped, duplicate, wrong ledger, no rever
 
 ### Format
 - **Companies:** **Schedule III, Division I** (AS) or **Division II** (Ind AS).
-- **Non-corporates** (firm, LLP, proprietor): use the ICAI Guidance Note formats: FY 2025-26 for turnover above ₹5 crore, all entities from FY 2026-27 (details in `Statements_Workflow.md`, S2).
+- **Non-corporates** (firm, LLP, proprietor): use the ICAI Guidance Note formats: FY 2025-26 for turnover above ₹5 crore, all entities from FY 2026-27 (details in `Statements_Workflow.md`, S2; line order and notes for every entity type in `Formats.md`).
 
 **Balance Sheet (Div I):**
 - **Equity and liabilities:**
   - Shareholders' funds: share capital, reserves and surplus;
   - non-current liabilities: long-term borrowings, deferred tax liability (net), other long-term liabilities, long-term provisions;
-  - current liabilities: short-term borrowings, trade payables (**MSME and others shown separately, with ageing**), other current liabilities, short-term provisions.
+  - current liabilities: short-term borrowings (including current maturities of long-term loans), trade payables (**MSME and others shown separately, with ageing**), other current liabilities, short-term provisions.
 - **Assets:**
-  - Non-current assets: PPE and intangible assets (with CWIP ageing), non-current investments, deferred tax asset (net), long-term loans and advances;
+  - Non-current assets: PPE and intangible assets (with CWIP ageing), non-current investments, deferred tax asset (net), long-term loans and advances, other non-current assets (including security deposits);
   - current assets: current investments, inventories, trade receivables (**ageing schedule**), cash and bank balances, short-term loans and advances.
 
 **Statement of Profit and Loss:**

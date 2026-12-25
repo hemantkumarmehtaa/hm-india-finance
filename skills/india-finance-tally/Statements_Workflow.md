@@ -22,13 +22,16 @@ Use this to prepare statements for a client and period. The line-item layouts ar
 
 ## S2. Choose the format
 
+Line order, captions and note contents for each entity are in `Formats.md`. Read its section for the entity before mapping.
+
 | Entity | Format |
 |---|---|
 | Company following AS | Schedule III, Division I |
 | Company following Ind AS | Schedule III, Division II |
 | NBFC following Ind AS | Schedule III, Division III |
 | LLP | ICAI Guidance Note on Financial Statements of LLPs (Aug 2023) |
-| Partnership, proprietorship, HUF, AOP, society, trust | ICAI Guidance Note on Financial Statements of Non-Corporate Entities (Aug 2023), unless a law prescribes the entity's own format |
+| Partnership, proprietorship, HUF, AOP | ICAI Guidance Note on Financial Statements of Non-Corporate Entities (Aug 2023), unless a law prescribes the entity's own format |
+| Society, trust, other not-for-profit | ICAI Technical Guide on NPO accounting (`Formats.md`, section 7), unless a law prescribes the form |
 
 **When the two ICAI Guidance Notes apply** (ICAI announcement of 31 March 2026; checked 25-Dec-2026 through published reports of it):
 
@@ -42,7 +45,8 @@ Accounting Standards apply separately from these notes, so the relaxation did no
 
 **Firm and LLP points:**
 - Show partners' capital (fixed/current) partner by partner: opening, introduced, interest, remuneration, share of profit, drawings, closing.
-- Show partners' remuneration and interest on capital separately, not inside employee cost or finance cost.
+- Partners' remuneration is a separate line after the expenses. Interest on partners' capital goes in finance costs, on its own line in the note.
+- Cost of goods sold is one line on the face, broken up in the note.
 - Check both against the deed. The income-tax limit on them is a tax computation matter, not a presentation one.
 
 **Rounding for companies (Schedule III, based on total income):**
@@ -120,7 +124,7 @@ Build it in Excel with live formulas, so that a changed ledger or stock figure f
 
 **3. Statements:** each line = SUMIFS of its line code on the TB sheet, divided by the divisor. Liabilities and income are Cr - Dr; assets and expenses are Dr - Cr.
 - **Stock:** when the TB shows opening stock, change in inventories = opening - closing, and the Balance Sheet shows the closing figure from Inputs.
-- **Profit:** add the P&L profit to reserves (company) or capital (others) by formula. For firms and LLPs, split it partner by partner in the capital note.
+- **Profit:** add the P&L profit to reserves (company), partners' current account (LLP) or capital (others) by formula. For firms and LLPs, split it partner by partner in the capital note.
 
 **4. Notes, Ratios, Variance:** Notes list the ledgers behind each line and total to it. Ratios and Variance are formulas on the statements (S6). If ratios use closing balances, say so; the Schedule III note needs averages.
 
@@ -132,7 +136,7 @@ Build it in Excel with live formulas, so that a changed ledger or stock figure f
 
 | Balance Sheet: equity and liabilities | | Balance Sheet: assets | | P&L | |
 |---|---|---|---|---|---|
-| CAP | Share / partners' / owner's capital | PPE | Property, plant and equipment | REV | Revenue from operations |
+| CAP | Share capital / LLP contribution / owners' capital | PPE | Property, plant and equipment | REV | Revenue from operations |
 | RES | Reserves and surplus | INT | Intangible assets | OI | Other income |
 | LTB | Long-term borrowings | CWIP | Capital work-in-progress | MAT | Cost of materials consumed |
 | DTL | Deferred tax liability | NCI | Non-current investments | PUR | Purchases of stock-in-trade |
@@ -141,16 +145,18 @@ Build it in Excel with live formulas, so that a changed ledger or stock figure f
 | STB | Short-term borrowings | ONCA | Other non-current assets | FIN | Finance costs |
 | TPM | Trade payables: micro and small | CI | Current investments | DEP | Depreciation and amortisation |
 | TPO | Trade payables: others | INV | Inventories | OTH | Other expenses |
-| OCL | Other current liabilities | TR | Trade receivables | PREM | Partners' remuneration and interest (llp/firm only) |
+| OCL | Other current liabilities | TR | Trade receivables | PREM | Partners' remuneration (llp/firm only) |
 | STP | Short-term provisions | CASH | Cash and bank | EXC | Exceptional items |
 | | | STLA | Short-term loans and advances | TAXC | Current tax |
-| | | OCA | Other current assets | TAXD | Deferred tax |
+| CUR | Partners' current account (llp only) | OCA | Other current assets | TAXD | Deferred tax |
+| SAM | Share application money (company only) | IUD | Intangible assets under development | TAXE | Tax of earlier years |
+| | | | | XO | Extraordinary items |
 
 ### Mapping rules
 | Tally group | Line |
 |---|---|
-| Capital Account | CAP |
-| Reserves & Surplus, Profit & Loss A/c | RES (company) or CAP (others) |
+| Capital Account | CAP; an LLP partner's current account to CUR |
+| Reserves & Surplus, Profit & Loss A/c | RES |
 | Secured Loans, Unsecured Loans | LTB; move the part due within 12 months to STB |
 | Bank OD A/c | STB |
 | Sundry Creditors | TPO; micro and small enterprises to TPM |
@@ -161,7 +167,7 @@ Build it in Excel with live formulas, so that a changed ledger or stock figure f
 | Stock-in-Hand | INV |
 | Sundry Debtors | TR |
 | Bank Accounts, Cash-in-Hand | CASH |
-| Deposits (Asset) | LTLA |
+| Deposits (Asset) | ONCA; bank fixed deposits to CASH or by maturity |
 | Loans & Advances (Asset) | STLA |
 | Current Assets | OCA |
 | Sales Accounts, Direct Incomes | REV |
@@ -169,6 +175,6 @@ Build it in Excel with live formulas, so that a changed ledger or stock figure f
 | Purchase Accounts | PUR; raw materials to MAT |
 | Direct and Indirect Expenses | OTH, except the ledgers below |
 
-- **By ledger name (review each):** salary, wages, bonus, PF, ESI to EMP; depreciation to DEP; loan interest to FIN; partners' remuneration and interest on capital to PREM; income tax to TAXC; deferred tax to TAXD. Interest on late GST, TDS or income tax stays in OTH.
+- **By ledger name (review each):** salary, wages, bonus, PF, ESI to EMP; depreciation to DEP; loan interest and interest on partners' capital to FIN; partners' remuneration to PREM; income tax to TAXC; deferred tax to TAXD. Interest on late GST, TDS or income tax stays in OTH.
 - **Opposite-side balances, for presentation only:** debtors in credit to OCL; creditors in debit and GST/TDS in debit to STLA; overdrawn banks to STB. List each one on the Regrouping sheet.
 - Anything else is "Unmapped" until the user confirms it.

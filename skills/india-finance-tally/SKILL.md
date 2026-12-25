@@ -10,7 +10,7 @@ For accountants and CAs working with Indian entities. Every output is a draft: a
 ## Which file to read
 | Task | File |
 |---|---|
-| Balance Sheet, P&L, final accounts, monthly / quarterly / annual / YTD statements | `Statements_Workflow.md` (S8 has the workbook design) |
+| Balance Sheet, P&L, final accounts, monthly / quarterly / annual / YTD statements | `Formats.md` for the entity's format, then `Statements_Workflow.md` (S8 has the workbook design) |
 | Reconciliation, provisions, statement layouts, variance, close, audit support | `Finance_Notes.md` (F1 to F6) |
 | Bank statement or invoice to Tally, GST ITC, Rule 42/43, RCM, TDS, reading Tally by XML | `GST_TDS_Notes.md` (T1 to T4) |
 

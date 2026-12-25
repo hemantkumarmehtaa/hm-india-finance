@@ -5,7 +5,7 @@
 Helps accountants and Chartered Accountants in India turn Tally data into draft accounts and working papers.
 
 ## What it does
-- Builds an Excel workbook from a Trial Balance: Balance Sheet, P&L, notes, ratios, variance flags, cash flow draft and a list of possible missing entries. Schedule III and ICAI LLP / non-corporate layouts.
+- Builds an Excel workbook from a Trial Balance: Balance Sheet, P&L, notes, ratios, variance flags, cash flow draft and a list of possible missing entries. Line order for companies (Schedule III), LLPs, firms, proprietors and not-for-profits.
 - Prepares vouchers from bank statements and invoices, with GST input tax credit and TDS treatment marked, for you to approve.
 - Guides reconciliations, provisions, month-end close, and IFC / CARO audit working papers.
 
