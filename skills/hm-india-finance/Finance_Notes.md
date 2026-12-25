@@ -343,5 +343,5 @@ Increase the sample for higher risk, a sole key control, a deficiency last year,
   - "month-end close / MIS" → F5;
   - "IFC / CARO / audit sampling / working paper" → F6.
 - **Give amounts in ₹ using lakh/crore grouping.** Use the client's own ledger names.
-- **Add the GST and TDS effect** to every accounting entry `GST_TDS_Notes.md`, T2 and T3.
+- **Add the GST and TDS effect** to every accounting entry (`GST_TDS_Notes.md`, T2 and T3).
 - **Check the current law.** Rates, limits and due dates change, so confirm them on the official sites (see SKILL.md) before relying on a figure.
