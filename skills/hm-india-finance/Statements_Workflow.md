@@ -64,7 +64,7 @@ Accounting Standards apply separately from these notes, so the relaxation did no
 7. Check that the opening balances match last year's signed closing balances. List any difference.
 
 ## S4. Map and build
-1. Make a mapping sheet: ledger > Tally group > statement line > note number. Every ledger must be mapped; show an "Unmapped" total, which must be nil.
+1. Make a mapping sheet: from ledger to Tally group, statement line and note number. Every ledger must be mapped; show an "Unmapped" total, which must be nil.
 2. Watch for ledgers in the wrong group, debtors with credit balances, creditors with debit balances, suspense balances and negative cash. Regroup for presentation only and list each regrouping.
 3. Build the P&L, then the Balance Sheet, with formulas linked to the mapped TB.
 4. Regroup last year's figures where this year's classification changed, and say so.
@@ -145,9 +145,9 @@ Build it in Excel with live formulas, so that a changed ledger or stock figure f
 | OLTL | Other long-term liabilities | DTA | Deferred tax asset | CHG | Changes in inventories |
 | LTP | Long-term provisions | LTLA | Long-term loans and advances | EMP | Employee benefits |
 | STB | Short-term borrowings | ONCA | Other non-current assets | FIN | Finance costs |
-| TPM | Trade payables: micro and small | CI | Current investments | DEP | Depreciation and amortisation |
+| TPM | Trade payables: micro and small | CINV | Current investments | DEP | Depreciation and amortisation |
 | TPO | Trade payables: others | INV | Inventories | OTH | Other expenses |
-| OCL | Other current liabilities | TR | Trade receivables | PREM | Partners' remuneration (llp/firm only) |
+| OCL | Other current liabilities | TREC | Trade receivables | PREM | Partners' remuneration (llp/firm only) |
 | STP | Short-term provisions | CASH | Cash and cash equivalents (with other bank balances) | EXC | Exceptional items |
 | | | STLA | Short-term loans and advances | TAXC | Current tax |
 | CUR | Partners' current account (llp only) | OCA | Other current assets | TAXD | Deferred tax |
@@ -165,9 +165,9 @@ Build it in Excel with live formulas, so that a changed ledger or stock figure f
 | Current Liabilities, Duties & Taxes | OCL |
 | Provisions | STP |
 | Fixed Assets | PPE; intangibles to INT, capital work-in-progress to CWIP |
-| Investments | NCI; current ones to CI |
+| Investments | NCI; current ones to CINV |
 | Stock-in-Hand | INV |
-| Sundry Debtors | TR |
+| Sundry Debtors | TREC |
 | Bank Accounts, Cash-in-Hand | CASH |
 | Deposits (Asset) | ONCA; bank fixed deposits to CASH or by maturity |
 | Loans & Advances (Asset) | STLA |
