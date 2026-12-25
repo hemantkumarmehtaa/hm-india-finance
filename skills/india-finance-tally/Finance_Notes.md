@@ -1,5 +1,7 @@
 # Finance bundle: accounting, close, reconciliation, audit (India + Tally)
 
+> **Tax rules and rates change.** These notes date from December 2026. Check the current law on official sites before relying on them. Drafts only; professional review needed.
+
 These notes are adapted from Anthropic's finance plugin (Apache-2.0) and re-written for **Indian practice**:
 - **Accounting:** AS / Ind AS, Schedule III.
 - **Audit:** Standards on Auditing (SA), IFC/ICFR, CARO 2020.

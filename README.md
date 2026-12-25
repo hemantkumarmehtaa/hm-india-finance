@@ -17,8 +17,14 @@ The plugin contains only written instructions. It has no scripts, no server and 
 
 See the [Privacy policy](PRIVACY.md).
 
-## Limits
-Outputs are drafts, not professional, tax or legal advice. A qualified professional must review them. Rates and rules change: check official sources. Tally and TallyPrime are trademarks of their owner. This project is independent and not affiliated with or endorsed by Tally Solutions, ICAI or Anthropic.
+## Disclaimer
+- **Tax rules change often.** The tax notes were written in December 2026 and may be out of date. Check current rates, thresholds and due dates on official sites before acting.
+- **Drafts, not advice.** Outputs are not tax, legal, accounting or audit advice. A qualified professional must review them before posting, signing or filing.
+- **AI can make mistakes.** Check every figure against your records. You are responsible for your books and filings.
+- **No warranty.** Free and "as is". To the extent the law allows, the author is not liable for loss from its use.
+- **Independent.** Not affiliated with or endorsed by ICAI, any government department, Tally Solutions or Anthropic. Tally and TallyPrime are trademarks of their owner.
+
+Read the full [Disclaimer](DISCLAIMER.md).
 
 ## Support
 Open an issue on this GitHub repository. Do not post client data in issues.

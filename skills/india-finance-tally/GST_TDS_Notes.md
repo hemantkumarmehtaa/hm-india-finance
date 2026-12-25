@@ -1,5 +1,7 @@
 # Documents to Tally, GST ITC, TDS and Tally XML
 
+> **Tax rules and rates change.** These notes date from December 2026. Check the current law on official sites before relying on them. Drafts only; professional review needed.
+
 The law here was read on the dates shown. Recheck rates and thresholds before relying on them.
 
 ## T1 Workflow: bank statement / invoice copy → Tally

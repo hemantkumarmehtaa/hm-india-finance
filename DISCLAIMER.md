@@ -1,0 +1,12 @@
+# Disclaimer
+
+Please read this before using HM India Finance.
+
+1. **Tax rules change.** GST, TDS, income-tax, Companies Act, accounting standard and ICAI rules, rates, thresholds, forms and due dates change often. The tax notes were written in December 2026 and may be out of date when you read them. There is no promise that they will be updated. Always check the current position on the official sites (incometaxindia.gov.in, cbic-gst.gov.in, gst.gov.in, mca.gov.in, icai.org) before you act.
+2. **Not professional advice.** This plugin gives general working help. It is not tax, legal, accounting, audit or investment advice, and using it does not create a client or professional relationship with the author.
+3. **Drafts only.** Every statement, entry, working and note is a draft. A qualified professional who knows the facts must review it before it is posted, signed, filed or relied on.
+4. **AI can make mistakes.** Claude may misread a document, map a ledger wrongly, calculate wrongly or state a rule wrongly. Results can differ each time. Check figures against the source records.
+5. **You are responsible.** You decide what to use, and you are responsible for your books, returns, filings, payments, interest and penalties. Take a backup before importing anything into Tally.
+6. **Client data.** Share data only if you are allowed to, and remove details that the task does not need.
+7. **No warranty, limited liability.** The plugin is free and provided "as is", without warranties of any kind. To the extent the law allows, the author is not liable for any loss arising from its use. See sections 7 and 8 of the Apache-2.0 licence.
+8. **Independent project.** It is not affiliated with, approved by or endorsed by ICAI, any government department, Tally Solutions or Anthropic. It is not an advertisement for, or an offer of, professional services.

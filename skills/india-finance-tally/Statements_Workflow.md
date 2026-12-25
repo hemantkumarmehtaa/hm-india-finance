@@ -1,5 +1,7 @@
 # Financial statements workflow (Indian entities, from Tally)
 
+> **Tax rules and rates change.** These notes date from December 2026. Check the current law on official sites before relying on them. Drafts only; professional review needed.
+
 Use this to prepare statements for a client and period. The line-item layouts are in F3 of `Finance_Notes.md` and the variance method is in F4. This file gives the steps, the format to choose, and the output. S8 describes the workbook to build.
 
 ## S1. Settle the request first
