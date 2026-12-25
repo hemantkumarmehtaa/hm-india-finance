@@ -1,9 +1,9 @@
 ---
-name: india-finance-tally
+name: hm-india-finance
 description: Indian accounting work with TallyPrime data - builds draft Balance Sheet, P&L, notes, ratios and variance in Excel from a Trial Balance (Schedule III or ICAI LLP / non-corporate formats), prepares vouchers from bank statements and invoices with GST ITC and TDS treatment, answers TallyPrime how-to questions, and helps with reconciliations, provisions, month-end close and IFC/CARO audit working papers. Use for any TallyPrime how-to, Indian final accounts, trial balance, GST ITC, Rule 42/43, RCM, TDS, BRS, provision entry, close or audit support request.
 ---
 
-# India finance and Tally
+# HM India Finance
 
 For accountants and CAs working with Indian entities. Every output is a draft: a qualified professional must review it before it is posted, signed or filed. Say so when delivering. Reply in the user's language.
 
